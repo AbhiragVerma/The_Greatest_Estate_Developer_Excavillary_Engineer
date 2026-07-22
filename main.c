@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include "core/ui.h"
 #include "chapters/chapter1/intro.h"
+#include "core/exit.h"
 
 int main(void)
 {
@@ -53,9 +54,8 @@ int main(void)
                 break;
 
             case 4:
-                printf("\nThank you for playing!\n");
-                printf("Exiting the game...\n");
-                exit(0);
+                exitScreen();
+                // exit(0);
 
             default:
                 printf("\nInvalid choice!\n");
